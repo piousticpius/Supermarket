@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Supermarket.API", "Supermarket.API\Supermarket.API.csproj", "{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{0E11586B-0157-424C-821F-09D0CD7C0545}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{39898B69-2215-4630-8FEC-C6FC43323C80}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{1FC08AA4-F386-4A6B-B587-2811A1CDE908}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Supermarket.Domain", "Supermarket.Domain\Supermarket.Domain.csproj", "{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{C3F29934-C27A-4D4A-93C8-841979CE44ED}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Supermarket.Application", "Supermarket.Application\Supermarket.Application.csproj", "{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{B00A0E97-38CA-4F64-B90B-464BDCD32934}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Supermarket.Infrastructure", "Supermarket.Infrastructure\Supermarket.Infrastructure.csproj", "{0E9904E4-7858-4030-9DCF-50BE6E5C36C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E9904E4-7858-4030-9DCF-50BE6E5C36C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E9904E4-7858-4030-9DCF-50BE6E5C36C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E9904E4-7858-4030-9DCF-50BE6E5C36C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E9904E4-7858-4030-9DCF-50BE6E5C36C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D1BE89B4-C8E2-494F-AD46-4CA59C73C95A} = {39898B69-2215-4630-8FEC-C6FC43323C80}
+		{39898B69-2215-4630-8FEC-C6FC43323C80} = {0E11586B-0157-424C-821F-09D0CD7C0545}
+		{1FC08AA4-F386-4A6B-B587-2811A1CDE908} = {0E11586B-0157-424C-821F-09D0CD7C0545}
+		{363220EE-72F8-44A3-ADF1-7A02BFE4A6C5} = {1FC08AA4-F386-4A6B-B587-2811A1CDE908}
+		{C3F29934-C27A-4D4A-93C8-841979CE44ED} = {0E11586B-0157-424C-821F-09D0CD7C0545}
+		{7BF06BE9-AED6-4E7C-9BDE-D23D8420BAAD} = {C3F29934-C27A-4D4A-93C8-841979CE44ED}
+		{B00A0E97-38CA-4F64-B90B-464BDCD32934} = {0E11586B-0157-424C-821F-09D0CD7C0545}
+		{0E9904E4-7858-4030-9DCF-50BE6E5C36C6} = {B00A0E97-38CA-4F64-B90B-464BDCD32934}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8C7EEF7-13BA-4846-A0C9-CD5C0D2F7629}
+	EndGlobalSection
+EndGlobal
